@@ -1,0 +1,28 @@
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+}
+.hero {
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to right, #667eea, #764ba2);
+  color: white;
+  text-align: center;
+}
+.features {
+  padding: 80px 0;
+}
+
+.feature-card {
+  text-align: center;
+  padding: 20px;
+}
+.footer {
+  background: #111;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
