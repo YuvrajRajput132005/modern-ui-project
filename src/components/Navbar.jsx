@@ -1,21 +1,22 @@
-import { AppBar, Toolbar, Typography, Button } from '@mui/material'
+import { Navbar, Nav, Container } from "react-bootstrap";
+import { Link } from "react-router-dom";
 
-const Navbar = () => {
+const NavbarComponent = () => {
   return (
-    <AppBar position="static" color="transparent" elevation={0}>
-
-
-      <Toolbar className="container">
-        <Typography variant="h6" sx={{ flexGrow: 1 }}>
+    <Navbar bg="light" expand="lg">
+      <Container>
+        <Navbar.Brand as={Link} to="/">
           AI Startup
-        </Typography>
+        </Navbar.Brand>
 
-        <Button color="primary">Home</Button>
-        <Button color="primary">Features</Button>
-        <Button variant="contained">Get Started</Button>
-      </Toolbar>
-    </AppBar>
-  )
-}
+        <Nav className="ms-auto">
+          <Nav.Link as={Link} to="/">Home</Nav.Link>
+          <Nav.Link as={Link} to="/projects">Projects</Nav.Link>
+          <Nav.Link as={Link} to="/contact">Contact</Nav.Link>
+        </Nav>
+      </Container>
+    </Navbar>
+  );
+};
 
-export default Navbar
+export default NavbarComponent;

@@ -1,13 +1,11 @@
-import Navbar from '../components/Navbar'
 import HeroSection from '../components/HeroSection'
 import FeatureCard from '../components/FeatureCard'
-import Footer from '../components/Footer'
 
 const Home = () => {
   return (
     <>
-      <Navbar />
       <HeroSection />
+
       <div className="container features">
         <div className="row">
           <div className="col-md-4">
@@ -32,7 +30,6 @@ const Home = () => {
           </div>
         </div>
       </div>
-      <Footer/>
     </>
   )
 }
